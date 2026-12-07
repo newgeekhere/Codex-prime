@@ -6,12 +6,25 @@
   <title>Cookies / Données personnelles · Codex-prime</title>
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="footer.css">
+  <link rel="stylesheet" href="consentement.css">
+  <script src="consentement.js"></script>
 </head>
 <body>
   <main class="information-page">
     <a href="index.html">← Accueil</a>
     <h1>Cookies / Données personnelles</h1>
-    <h2>Contact</h2><p>Les courriels adressés à SCAP servent à traiter les demandes. Durée de conservation : 1 an. N’envoyez que les informations nécessaires à votre demande.</p><h2>Services présents sur le site</h2><p>Le catalogue charge une image externe, le service de protection Turnstile de Cloudflare et une API pour ses fonctions interactives. Ces chargements transmettent des informations de connexion aux services concernés. Aucun traceur supplémentaire n’a été ajouté avec ces pages.</p><p>Les modalités détaillées des cookies, la base juridique des traitements et les modalités d’exercice des droits restent à renseigner par SCAP après vérification de sa configuration.</p><p>Pour toute question : <a href="contact.html">Contact</a>.</p>
+    <h2>Contact</h2>
+    <p>Les courriels adressés à SCAP servent à traiter les demandes. Durée de conservation : 1 an. N’envoyez que les informations nécessaires à votre demande.</p>
+    <h2>Services présents sur le site</h2>
+    <p>Le catalogue propose deux usages désactivés tant que vous ne les avez pas acceptés :</p>
+    <ul>
+      <li><strong>Image externe du catalogue :</strong> une illustration chargée depuis formations.mehdiguiraud.com.</li>
+      <li><strong>Fonctions interactives du catalogue :</strong> lecture et envoi de fiches et commentaires via l’API Cloudflare Worker. Cloudflare Turnstile est chargé à l’ouverture du formulaire pour protéger l’envoi.</li>
+    </ul>
+    <p>Ces chargements peuvent transmettre des informations de connexion aux services concernés. Les liens externes ne chargent leur destination que si vous les ouvrez. Le site n’intègre actuellement ni outil de statistiques, ni vidéo YouTube, ni carte.</p>
+    <p>Votre choix est conservé sur cet appareil dans le localStorage avec sa date, sa version et une échéance de six mois. Vous pouvez le modifier à tout moment avec le lien « Paramétrer vos choix » en bas de chaque page.</p>
+    <p>Les modalités détaillées des cookies, la base juridique des traitements et les modalités d’exercice des droits restent à renseigner par SCAP après vérification de sa configuration.</p>
+    <p>Pour toute question : <a href="contact.html">Contact</a>.</p>
   </main>
   <footer class="site-footer">
   <nav aria-label="Pied de page"><ul>
@@ -22,6 +35,7 @@
     <li><a href="index.html">Site de Scap</a></li>
     <li><a href="donnees-personnelles.html">Cookies / Données personnelles</a></li>
     <li><a href="mentions-legales.html">Mentions légales</a></li>
+      <li><a href="#parametrer-vos-choix" data-open-consent>Paramétrer vos choix</a></li>
   </ul></nav>
 </footer>
 </body>

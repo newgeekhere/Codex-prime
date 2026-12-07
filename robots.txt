@@ -1,0 +1,16 @@
+# These rules apply only if this file is served at
+# https://newgeekhere.github.io/robots.txt .
+# A GitHub Pages project repository alone serves it under /Codex-prime/robots.txt,
+# which crawlers do not use as the robots.txt for this host.
+
+User-agent: GPTBot
+Disallow: /Codex-prime/
+
+User-agent: ClaudeBot
+Disallow: /Codex-prime/
+
+User-agent: Google-Extended
+Disallow: /Codex-prime/
+
+User-agent: CCBot
+Disallow: /Codex-prime/

@@ -1,0 +1,24 @@
+.consentement-ouvert { overflow: hidden; }
+.consentement-overlay[hidden], .consentement-overlay [hidden], [data-consent-image] [hidden] { display: none !important; }
+.consentement-overlay { position: fixed; inset: 0; z-index: 1000; display: grid; place-items: center; padding: 16px; background: rgba(15, 20, 32, .72); }
+.consentement-dialog { width: min(660px, 100%); max-height: 90vh; overflow: auto; padding: clamp(24px, 5vw, 36px); border-radius: 20px; background: #fff; color: #172033; box-shadow: 0 24px 70px rgba(0,0,0,.3); font: 16px/1.5 system-ui, sans-serif; }
+.consentement-dialog h2 { margin: 0 0 12px; font-size: 1.65rem; line-height: 1.2; }
+.consentement-dialog p { margin: 0 0 14px; }
+.consentement-dialog a { color: #163f9c; text-decoration: underline; }
+.consentement-actions { display: flex; gap: 10px; margin-top: 24px; }
+.consentement-actions button { flex: 1 1 0; min-width: 0; }
+.consentement-dialog button { min-height: 48px; padding: 10px 14px; border: 2px solid #172033; border-radius: 10px; background: #172033; color: #fff; font: inherit; font-weight: 700; cursor: pointer; }
+.consentement-dialog button:hover { background: #304466; }
+.consentement-dialog :focus-visible { outline: 3px solid #164ec9; outline-offset: 3px; }
+.consentement-option { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 16px 0; border-top: 1px solid #aeb8c8; cursor: pointer; }
+.consentement-option small { display: block; color: #42526b; font-size: .85rem; }
+.consentement-option input { appearance: none; position: relative; width: 50px; height: 30px; flex: none; margin: 0; border: 2px solid #42526b; border-radius: 999px; background: #e4e9f1; cursor: pointer; }
+.consentement-option input::before { content: ''; position: absolute; top: 3px; left: 3px; width: 20px; height: 20px; border-radius: 50%; background: #172033; transition: transform .15s ease; }
+.consentement-option input:checked { background: #163f9c; border-color: #163f9c; }
+.consentement-option input:checked::before { background: #fff; transform: translateX(20px); }
+.consentement-save { width: 100%; margin-top: 16px; }
+[data-consent-image] [data-show-image] { min-height: 120px; width: 100%; border: 2px solid currentColor; border-radius: 18px; background: #fff; color: #172033; font: inherit; font-weight: 700; cursor: pointer; }
+[data-consent-image] [data-show-image]:focus-visible { outline: 3px solid #164ec9; outline-offset: 3px; }
+@media (max-width: 540px) { .consentement-actions { flex-direction: column; } }
+@media (forced-colors: active) { .consentement-option input { appearance: auto; } .consentement-option input::before { display: none; } }
+@media (prefers-reduced-motion: reduce) { .consentement-option input::before { transition: none; } }
