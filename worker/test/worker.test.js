@@ -89,7 +89,10 @@ test('HTML inventory has a fixed ID and both actions for each catalog item', asy
  assert.match(html,/turnstileSiteKey='0x4AAAAAAF6HheU0hxAIjwhO'/);
  assert.match(html,/action:'soumission'/);
  assert.match(html,/turnstileToken\}\)/);
- assert.match(html,/api\.js\?render=explicit&amp;onload=onTurnstileLoaded/);
+ assert.match(html,/script\.src='https:\/\/challenges\.cloudflare\.com\/turnstile\/v0\/api\.js\?render=explicit&onload=onTurnstileLoaded'/);
+ assert.doesNotMatch(html,/<script src="https:\/\/challenges\.cloudflare\.com\/turnstile/);
+ assert.match(html,/data-src="https:\/\/formations\.mehdiguiraud\.com/);
+ assert.doesNotMatch(html,/<img src="https:\/\/formations\.mehdiguiraud\.com/);
  assert.match(html,/request\('\/outils'\)/);
  assert.match(html,/request\(`\/outils\/\$\{id\}\/commentaires`\)/);
  assert.match(html,/request\(`\/outils\/\$\{editingId\}\/commentaires`/);
