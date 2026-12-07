@@ -17,5 +17,12 @@
       "binding": "DATA",
       "bucket_name": "formation-s4-donnees-mon-groupe"
     }
+  ],
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "projet-db",
+      "database_id": "7f20d2fc-ba39-4af0-869e-7d5e4a0bc161"
+    }
   ]
 }
